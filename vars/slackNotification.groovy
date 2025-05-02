@@ -13,7 +13,7 @@ def call(String ch, String buildStatus = 'STARTED', String domain, String token)
             color = '#f2f542' // Yellow
             break
         default:
-            color = '#FFFFFF' // White
+            color = '#0000FF' // White
     }
 
     def msg = "Job ${env.JOB_NAME} ${env.BUILD_NUMBER} (<${env.BUILD_URL}|Open>) is ${buildStatus}"
