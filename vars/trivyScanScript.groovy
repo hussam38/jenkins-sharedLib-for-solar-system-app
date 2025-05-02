@@ -1,6 +1,6 @@
 def vulnerability(Map args = [:]) {
     loadScript(name: 'trivy.sh')
-    sh "./trivy.sh" ${args.imageName} ${args.imageTag} ${args.severity} ${args.exitCode}
+    sh "./trivy.sh ${args.imageName} ${args.imageTag} ${args.severity} ${args.exitCode}"
 }
 
 def reportsConverter() {
